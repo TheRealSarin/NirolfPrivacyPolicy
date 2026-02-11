@@ -14,10 +14,6 @@ While the core gameplay of the Application does not collect personal data, the A
 
 The Application does not gather precise information about the location of your mobile device.
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
-
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
-
 Third Party Access
 
 Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
@@ -40,7 +36,7 @@ You can stop all collection of information by the Application easily by uninstal
 
 Data Retention Policy
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at support@flowconstructstudios.co.uk and they will respond in a reasonable time.
+Since the Application does not collect User Provided Data (such as names, emails, or account details), the Service Provider does not store or retain any personal user data. Data collected automatically by third-party services (Google AdMob) is managed and retained in accordance with their respective privacy policies.
 
 Children
 
